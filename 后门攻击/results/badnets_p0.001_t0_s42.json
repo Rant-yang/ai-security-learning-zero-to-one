@@ -1,0 +1,32 @@
+{
+  "tag": "p0.001_t0_s42",
+  "target": 0,
+  "poison_rate": 0.001,
+  "poison_count": 60,
+  "train_size": 60000,
+  "trigger": {
+    "size": 3,
+    "value": 1.0,
+    "position": "bottom-right"
+  },
+  "epochs": 5,
+  "seed": 42,
+  "clean_acc": 0.9896,
+  "asr": 0.997,
+  "asr_per_class": {
+    "1": 1.0,
+    "2": 0.9952,
+    "3": 0.9901,
+    "4": 0.998,
+    "5": 0.9978,
+    "6": 0.999,
+    "7": 0.9971,
+    "8": 1.0,
+    "9": 0.996
+  },
+  "baseline": {
+    "clean_acc": 0.9889,
+    "asr": 0.0011
+  },
+  "elapsed_sec": 46.2
+}

@@ -1,0 +1,14 @@
+{
+  "tag": "p0.000_t0_s42",
+  "dataset": "CIFAR-10",
+  "model": "resnet18-cifar",
+  "poison_rate": 0.0,
+  "poison_count": 0,
+  "target": 0,
+  "epochs": 20,
+  "seed": 42,
+  "clean_acc": 0.8562,
+  "asr": null,
+  "asr_per_class": {},
+  "elapsed_sec": 672.6
+}

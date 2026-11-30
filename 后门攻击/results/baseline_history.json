@@ -1,0 +1,43 @@
+{
+  "clean_acc": 0.9898,
+  "test_loss": 0.0303,
+  "epochs": 5,
+  "seed": 42,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.255,
+      "train_acc": 0.9244,
+      "test_loss": 0.0758,
+      "test_acc": 0.9761
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0609,
+      "train_acc": 0.9814,
+      "test_loss": 0.0522,
+      "test_acc": 0.9823
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0419,
+      "train_acc": 0.9875,
+      "test_loss": 0.0348,
+      "test_acc": 0.9875
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0318,
+      "train_acc": 0.9903,
+      "test_loss": 0.038,
+      "test_acc": 0.9873
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0252,
+      "train_acc": 0.9917,
+      "test_loss": 0.0303,
+      "test_acc": 0.9898
+    }
+  ]
+}

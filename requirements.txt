@@ -1,9 +1,17 @@
 # AI Security Learning Dependencies
+
+# 核心：模型训练与对抗攻击（day 1-4、后门攻击）
 torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.21.0
+pillow>=9.0.0
+matplotlib>=3.5.0
+
+# 模型编辑 / Prompt 相关（day 3-4、模型编辑攻击）
 transformers>=4.30.0
 datasets>=2.0.0
 accelerate>=0.20.0
-numpy>=1.21.0
-pillow>=9.0.0
-gradio>=3.0.0
-networkx>=3.0
+
+# 说明：
+# - day 3 的社会工程实验需要本地启动 Ollama（模型 qwen3:8b），不走 pip
+# - 模型编辑实验需要本地已有 GPT-2 权重，脚本里的 model_path 需按本机路径修改

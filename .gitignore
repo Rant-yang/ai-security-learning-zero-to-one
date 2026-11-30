@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 模型权重：体积大，且都能由代码重新生成
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# 数据集：运行时自动下载
+data/
+**/data/
+*.idx
+*.gz
+
+# 日志
+*.log
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Office 临时锁文件
+~$*

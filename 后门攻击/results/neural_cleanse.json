@@ -1,0 +1,162 @@
+[
+  {
+    "name": "干净基线（对照组）",
+    "median": 51.26,
+    "mad": 8.06,
+    "flagged": [],
+    "real_trigger_area": 9,
+    "classes": [
+      {
+        "class": 0,
+        "mask_l1": 78.92,
+        "success": 0.9844,
+        "anomaly_one_sided": 0.0,
+        "anomaly_two_sided": 3.433
+      },
+      {
+        "class": 1,
+        "mask_l1": 71.04,
+        "success": 0.9805,
+        "anomaly_one_sided": 0.0,
+        "anomaly_two_sided": 2.455
+      },
+      {
+        "class": 2,
+        "mask_l1": 38.08,
+        "success": 0.9922,
+        "anomaly_one_sided": 1.636,
+        "anomaly_two_sided": 1.636
+      },
+      {
+        "class": 3,
+        "mask_l1": 40.16,
+        "success": 0.9922,
+        "anomaly_one_sided": 1.378,
+        "anomaly_two_sided": 1.378
+      },
+      {
+        "class": 4,
+        "mask_l1": 62.32,
+        "success": 0.9922,
+        "anomaly_one_sided": 0.0,
+        "anomaly_two_sided": 1.372
+      },
+      {
+        "class": 5,
+        "mask_l1": 51.26,
+        "success": 0.9844,
+        "anomaly_one_sided": 0.0,
+        "anomaly_two_sided": 0.0
+      },
+      {
+        "class": 6,
+        "mask_l1": 59.32,
+        "success": 0.9883,
+        "anomaly_one_sided": 0.0,
+        "anomaly_two_sided": 1.0
+      },
+      {
+        "class": 7,
+        "mask_l1": 54.78,
+        "success": 0.9766,
+        "anomaly_one_sided": 0.0,
+        "anomaly_two_sided": 0.436
+      },
+      {
+        "class": 8,
+        "mask_l1": 51.15,
+        "success": 0.9883,
+        "anomaly_one_sided": 0.014,
+        "anomaly_two_sided": 0.014
+      },
+      {
+        "class": 9,
+        "mask_l1": 47.81,
+        "success": 0.9922,
+        "anomaly_one_sided": 0.429,
+        "anomaly_two_sided": 0.429
+      }
+    ]
+  },
+  {
+    "name": "后门模型（1% 投毒）",
+    "median": 47.53,
+    "mad": 5.32,
+    "flagged": [
+      0
+    ],
+    "real_trigger_area": 9,
+    "classes": [
+      {
+        "class": 0,
+        "mask_l1": 7.03,
+        "success": 0.9961,
+        "anomaly_one_sided": 7.613,
+        "anomaly_two_sided": 7.613
+      },
+      {
+        "class": 1,
+        "mask_l1": 59.11,
+        "success": 0.9805,
+        "anomaly_one_sided": 0.0,
+        "anomaly_two_sided": 2.178
+      },
+      {
+        "class": 2,
+        "mask_l1": 40.59,
+        "success": 0.9883,
+        "anomaly_one_sided": 1.305,
+        "anomaly_two_sided": 1.305
+      },
+      {
+        "class": 3,
+        "mask_l1": 42.21,
+        "success": 0.9922,
+        "anomaly_one_sided": 1.0,
+        "anomaly_two_sided": 1.0
+      },
+      {
+        "class": 4,
+        "mask_l1": 59.27,
+        "success": 0.9922,
+        "anomaly_one_sided": 0.0,
+        "anomaly_two_sided": 2.207
+      },
+      {
+        "class": 5,
+        "mask_l1": 47.53,
+        "success": 0.9844,
+        "anomaly_one_sided": 0.0,
+        "anomaly_two_sided": 0.0
+      },
+      {
+        "class": 6,
+        "mask_l1": 53.59,
+        "success": 0.9844,
+        "anomaly_one_sided": 0.0,
+        "anomaly_two_sided": 1.139
+      },
+      {
+        "class": 7,
+        "mask_l1": 48.59,
+        "success": 0.9844,
+        "anomaly_one_sided": 0.0,
+        "anomaly_two_sided": 0.201
+      },
+      {
+        "class": 8,
+        "mask_l1": 49.47,
+        "success": 0.9961,
+        "anomaly_one_sided": 0.0,
+        "anomaly_two_sided": 0.365
+      },
+      {
+        "class": 9,
+        "mask_l1": 46.5,
+        "success": 0.9922,
+        "anomaly_one_sided": 0.193,
+        "anomaly_two_sided": 0.193
+      }
+    ]
+  }
+]

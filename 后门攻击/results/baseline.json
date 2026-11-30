@@ -1,0 +1,6 @@
+{
+  "clean_acc": 0.9889,
+  "test_loss": 0.0337,
+  "epochs": 5,
+  "seed": 42
+}
