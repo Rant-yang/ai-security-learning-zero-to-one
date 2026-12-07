@@ -28,9 +28,7 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
-ROOT = Path(__file__).resolve().parent.parent      # 后门攻击/
-SRC = ROOT / "report.md"
-OUT = ROOT / "report.docx"
+DEFAULT_ROOT = Path(__file__).resolve().parent.parent
 
 BODY_FONT = "宋体"
 HEAD_FONT = "黑体"
@@ -213,8 +211,8 @@ def absorb_continuation(lines, i):
 
 # ---------------- 主流程 ----------------
 
-def convert():
-    lines = SRC.read_text(encoding="utf-8").splitlines()
+def convert(src: Path, out: Path, root: Path):
+    lines = src.read_text(encoding="utf-8").splitlines()
     doc = Document()
     setup_styles(doc)
     add_page_number_footer(doc)
@@ -269,7 +267,7 @@ def convert():
         # 图片
         image_match = re.match(r"!\[[^\]]*\]\(([^)]+)\)", stripped)
         if image_match:
-            add_image(doc, ROOT / image_match.group(1).strip())
+            add_image(doc, root / image_match.group(1).strip())
             i += 1
             continue
 
@@ -292,7 +290,7 @@ def convert():
                 desc = re.sub(r"^【图\s*\d+\s*待插入】\s*", "", block[0]).replace("**", "")
                 if path_match:
                     caption = f"图 {number_match.group(1)}　{desc}" if number_match else desc
-                    add_image(doc, ROOT / path_match.group(1), caption=caption)
+                    add_image(doc, root / path_match.group(1), caption=caption)
                 else:
                     for text in block:
                         paragraph = doc.add_paragraph()
@@ -331,9 +329,18 @@ def convert():
         rest, i = absorb_continuation(lines, i)
         add_inline(doc.add_paragraph(), smart_join([stripped] + rest))
 
-    doc.save(OUT)
-    print(f"已生成: {OUT}")
+    doc.save(out)
+    print(f"已生成: {out}")
 
 
 if __name__ == "__main__":
-    convert()
+    import argparse
+
+    parser = argparse.ArgumentParser(description="把 report.md 转成 Word")
+    parser.add_argument("--src", default=None, help="markdown 文件路径")
+    parser.add_argument("--out", default=None, help="输出 docx 路径")
+    args = parser.parse_args()
+
+    src = Path(args.src).resolve() if args.src else DEFAULT_ROOT / "report.md"
+    out = Path(args.out).resolve() if args.out else src.with_suffix(".docx")
+    convert(src, out, src.parent)

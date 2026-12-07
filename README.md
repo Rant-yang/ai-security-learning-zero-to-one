@@ -35,9 +35,10 @@
 ├── report.md      实验报告（教师版；docx / pdf 同目录）
 ├── src/           可运行代码
 ├── results/       指标 json 与图表
-├── tools/         辅助脚本
 └── legacy/        早期失败实现 + 事后复盘
 ```
+
+仓库根目录的 `tools/md2docx.py` 可以把各主题的 `report.md` 转成 Word。
 
 新增主题直接照这个结构建文件夹。
 
